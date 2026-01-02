@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "pere": "Elevate Your Space : The Art of Stylish Furnishing",
+    "title": "News",
+    "image": "/Images/blog-1.webp",
+    "author": "New Post on",
+    "date": "June 1, 2025"
+  },
+  {
+    "id": 2,
+    "pere": "Transform Your Home with These Interior Design Trends",
+    "title": "News",
+    "image": "/Images/blog-2.webp",
+    "author": "New Post on",
+    "date": "June 5, 2025"
+  },
+  {
+    "id": 3,
+    "pere": "Maximize Comfort and Style : Furniture for Every Room",
+    "title": "News",
+    "image": "/Images/blog-3.webp",
+    "author": "New Post on",
+    "date": "June 10, 2025"
+  },
+  {
+    "id": 4,
+    "pere": "Sustainable Living : Eco-Friendly Furniture Choices",
+    "title": "News",
+    "image": "/Images/blog-4.webp",
+    "author": "New Post on",
+    "date": "June 15, 2025"
+  },
+  {
+    "id": 5,
+    "pere": "Creating Cozy Corners : Furniture Ideas for Small Spaces",
+    "title": "News",
+    "image": "/Images/blog-5.webp",
+    "author": "New Post on",
+    "date": "June 20, 2025"
+  },
+  {
+    "id": 6,
+    "pere": "The Future of Furniture : Smart and Functional Designs",
+    "title": "News",
+    "image": "/Images/blog-6.webp",
+    "author": "New Post on",
+    "date": "June 25, 2025"
+  },
+  {
+    "id": 7,
+    "pere": "Mix and Match : Combining Styles for a Unique Look",
+    "title": "News",
+    "image": "/Images/blog-7.webp",
+    "author": "New Post on",
+    "date": "June 30, 2025"
+  },
+  {
+    "id": 8,
+    "pere": "Furniture Maintenance Tips : Keeping Your Pieces Looking New",
+    "title": "News",
+    "image": "/Images/blog-8.webp",
+    "author": "New Post on",
+    "date": "July 5, 2025"
+  },
+  {
+    "id": 9,
+    "pere": "Outdoor Living : Stylish Furniture for Your Patio and Garden",
+    "title": "News",
+    "image": "/Images/blog-9.webp",
+    "author": "New Post on",
+    "date": "July 10, 2025"
+  },
+  {
+    "id": 10,
+    "pere": "The Psychology of Color in Interior Design",
+    "title": "News",
+    "image": "/Images/blog-10.webp",
+    "author": "New Post on",
+    "date": "July 15, 2025"
+  },
+  {
+    "id": 11,
+    "pere": "Budget-Friendly Decorating Ideas for Every Room",
+    "title": "News",
+    "image": "/Images/blog-11.webp",
+    "author": "New Post on",
+    "date": "July 20, 2025"
+  },
+  {
+    "id": 12,
+    "pere": "The Role of Lighting in Enhancing Your Home's Ambiance",
+    "title": "News",
+    "image": "/Images/blog-12.webp",
+    "author": "New Post on",
+    "date": "July 25, 2025"
+  }
+]

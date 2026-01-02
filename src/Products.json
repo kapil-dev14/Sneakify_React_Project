@@ -1,0 +1,129 @@
+[
+  {
+    "id": 1,
+    "images": "/Images/product1.webp",
+    "secondImage": "/Images/product1.webp",
+    "Productname": "Nike Court Legacy",
+    "price": "$99.99",
+    "tag": "New"
+  },
+  {
+    "id": 2,
+    "images": "/Images/product2.webp",
+    "secondImage": "/Images/product2.webp",
+    "Productname": "Pegasus Plus",
+    "price": "$152.97",
+    "oldPrice": "$190",
+    "tag": "Sale"
+  },
+  {
+    "id": 3,
+    "images": "/Images/product3.webp",
+    "secondImage": "/Images/product3.webp",
+    "Productname": "Nike Reina EasyOn",
+    "price": "$98.97",
+    "tag": "New"
+  },
+  {
+    "id": 4,
+    "images": "/Images/product4.webp",
+    "secondImage": "/Images/product4.webp",
+    "Productname": "Air Jordan 1 Retro High OG",
+    "price": "$184.99",
+    "tag": "Sale"
+  },
+  {
+    "id": 5,
+    "images": "/Images/product5.webp",
+    "secondImage": "/Images/product5.webp",
+    "Productname": "Sporty Trainers",
+    "price": "$69.99",
+    "tag": "New"
+  },
+  {
+    "id": 6,
+    "images": "/Images/product6.webp",
+    "secondImage": "/Images/product6.webp",
+    "Productname": "Nike SB Zoom Janoski OG",
+    "price": "$59.99"
+  },
+  {
+    "id": 7,
+    "images": "/Images/product7.webp",
+    "secondImage": "/Images/product7.webp",
+    "Productname": "Nike Journey Run",
+    "price": "$89.99"
+  },
+  {
+    "id": 8,
+    "images": "/Images/product8.webp",
+    "secondImage": "/Images/product8.webp",
+    "Productname": "Nike Field General",
+    "price": "$104.99"
+  },
+  {
+    "id": 9,
+    "images": "/Images/product9.webp",
+    "secondImage": "/Images/product9.webp",
+    "Productname": "Nike Structure 26 ",
+    "price": "$145",
+    "tag": "New"
+  },
+  {
+    "id": 10,
+    "images": "/Images/product10.webp",
+    "secondImage": "/Images/product10.webp",
+    "Productname": "Nike Revolution 8",
+    "price": "$99.99",
+    "tag": "Sale"
+  },
+  {
+    "id": 11,
+    "images": "/Images/product11.webp",
+    "secondImage": "/Images/product11.webp",
+    "Productname": "Nike C1Ty 'Street'",
+    "price": "$89.99"
+  },
+  {
+    "id": 12,
+    "images": "/Images/product12.webp",
+    "secondImage": "/Images/product12.webp",
+    "Productname": "Nike Pegasus Trail 5",
+    "price": "$131.99",
+    "tag": "Sale"
+  },
+  {
+    "id": 13,
+    "images": "/Images/product13.webp",
+    "secondImage": "/Images/product13.webp",
+    "Productname": "Nike Free Run 5.0",
+    "price": "$119.99",
+    "tag": "New"
+  },
+  {
+    "id": 14,
+    "images": "/Images/product14.webp",
+    "secondImage": "/Images/product14.webp",
+    "Productname": "Nike Air Force 1'07",
+    "price": "$114.99",
+    "oldPrice": "$150.99",
+    "tag": "Sale"
+  },
+  {
+    "id": 15,
+    "images": "/Images/product15.webp",
+    "secondImage": "/Images/product15.webp",
+    "Productname": "Bold Color Sneakers",
+    "price": "$89.99",
+    "tag": "New"
+  },
+  {
+    "id": 16,
+    "images": "/Images/product16.webp",
+    "secondImage": "/Images/product16.webp",
+    "Productname": "Nike Flex Control 4",
+    "price": "$49.97",
+    "oldPrice": "$70.99",
+    "tag": "Sale"
+  }
+]
